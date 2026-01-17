@@ -8,4 +8,4 @@ date: 2025-11-17
 venue: '2025 12th International IEEE/EMBS Conference on Neural Engineering (NER), San Diego, CA, USA.'
 paperurl: /files/NER25_paper.pdf
 citation: 'A. Hassett, S. Chen, Z.S. Chen, &quot;Rodent hippocampal-cortical population decoding and interactions in episodic memory tasks,&quot; <i>2025 12th International IEEE/EMBS Conference on Neural Engineering (NER)</i>, San Diego, CA, USA, 2025, pp. TBA-TBA, doi: TBA.'
---
+---
