@@ -9,7 +9,8 @@
 .news-block {
   margin-top: 2rem;
   padding-top: 1.25rem;
-  border-top: 1px solid #e6e6e6;
+  border-top: 1px solid #dcdcdc;
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 .page__content .news-heading {
@@ -36,7 +37,6 @@
 
 .news-list dt {
   color: #444;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   font-variant-numeric: tabular-nums;
   font-weight: 400;
 }
