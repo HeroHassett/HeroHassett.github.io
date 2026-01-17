@@ -20,6 +20,8 @@ I am also interested in data science and teaching mathematics ([discrete math le
 <div class="news-list">
   <div class="news-item">
     <div class="news-date">August 2025</div>
-    <div class="news-text">[Transformer conference paper](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138) was accepted to [IEEE NER 2025](https://neuro.embs.org/2025/).</div>
+    <div class="news-text" markdown="1">
+[Transformer conference paper](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138) was accepted to [IEEE NER 2025](https://neuro.embs.org/2025/).
+    </div>
   </div>
 </div>
