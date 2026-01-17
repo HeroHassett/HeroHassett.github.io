@@ -12,7 +12,9 @@ I am a third year undergraduate in Honors Mathematics and Computer Science at NY
 
 I study how to train and adapt large language models: [[Neural population decoding]](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138), [[Transformer evaluation]](https://iovs.arvojournals.org/article.aspx?articleid=2786644).
 
-I am also interested in data science and teaching mathematics (see [[discrete math lecture notes]](https://github.com/HeroHassett/Discrete-Math-Lessons))
+I am also interested in data science and teaching mathematics ([discrete math lecture notes](https://github.com/HeroHassett/Discrete-Math-Lessons)).
 
-**News**
-- Month YYYY — Add your update here.
+<hr style="width: 40%; margin: 1.5rem 0; border: 0; border-top: 1px solid #ddd;">
+
+## News
+Month YYYY — Add your update here.
