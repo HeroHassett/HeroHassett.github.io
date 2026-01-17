@@ -14,8 +14,6 @@ I study how to train and adapt large language models: [[Neural population decodi
 
 I am also interested in data science and teaching mathematics ([discrete math lecture notes](https://github.com/HeroHassett/Discrete-Math-Lessons)).
 
-<hr class="news-divider">
-
 <h2 class="news-heading">News</h2>
 <div class="news-list">
   <div class="news-item">
