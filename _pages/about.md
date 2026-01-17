@@ -16,10 +16,12 @@ I am also interested in data science and teaching mathematics ([discrete math le
 
 In my spare time, I enjoy reading, running, and snowboarding.
 
-<h2 class="news-heading">News</h2>
-<dl class="news-list">
-  <dt>August 2025</dt>
-  <dd><a href="https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138">Transformer conference paper</a> was accepted to <a href="https://neuro.embs.org/2025/">IEEE NER 2025</a>.</dd>
-  <dt>March 2023</dt>
-  <dd>Transformer evaluation abstract accepted to ARVO 2023 conference.</dd>
-</dl>
+<section class="news-block">
+  <h2 class="news-heading">News</h2>
+  <dl class="news-list">
+    <dt>August 2025</dt>
+    <dd><a href="https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138">Transformer conference paper</a> was accepted to <a href="https://neuro.embs.org/2025/">IEEE NER 2025</a>.</dd>
+    <dt>March 2023</dt>
+    <dd><a href="https://iovs.arvojournals.org/article.aspx?articleid=2786644"</a>Transformer evaluation abstract accepted to <a href="https://www.arvo.org/annual-meeting/about/past-meetings"</a>ARVO 2023 conference.</dd>
+  </dl>
+</section>

@@ -4,8 +4,8 @@ collection: courses
 courses_page: true
 ---
 
-These are my NYU courses.
+I have taken various mathematics and computer science courses at an undergraduate level at New York University from 2023 to 2027, specializing in diverse areas. Here, you can access some lecture notes, which include both official and personally organized materials. All rights are reserved by the course instructors for the official notes. Please use the homework and projects, if available, solely for reference purposes.
 
 | Course Number | Course Name | Semester | Instructor | Link |
 | --- | --- | --- | --- | --- |
-| TBD | TBD | TBD | TBD | TBD |
+| MA-UY 4644 | Honors Analysis I | Fall 2025 | Jalal Shatah | NA |
