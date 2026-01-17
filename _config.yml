@@ -212,7 +212,7 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
+  courses:
     output: true
     permalink: /:collection/:path/
   publications:
@@ -246,10 +246,10 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
+  # _courses
   - scope:
       path: ""
-      type: teaching
+      type: courses
     values:
       layout: single
       author_profile: true

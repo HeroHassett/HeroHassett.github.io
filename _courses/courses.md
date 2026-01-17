@@ -1,6 +1,6 @@
 ---
 title: "Courses"
-collection: teaching
+collection: courses
 courses_page: true
 ---
 
