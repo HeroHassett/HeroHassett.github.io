@@ -12,3 +12,5 @@ I am a third year undergraduate in Honors Mathematics and Computer Science at NY
 
 I study how to train and adapt large language models: [[Neural population decoding]](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138), [[Transformer evaluation]](https://iovs.arvojournals.org/article.aspx?articleid=2786644).
 
+I am also interested in Stochastic Calculus, Statistics, Probability Theory, and Data Science (see )
+
