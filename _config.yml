@@ -21,7 +21,7 @@ repository               : "HeroHassett/HeroHassett.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Headshot.png"
+  avatar           : "Headshot_2.png"
   name             : "Alex Hassett"
   pronouns         : "he/him" # example: "she/her"  
   bio              : "Mathematics and Computer Science Student"
