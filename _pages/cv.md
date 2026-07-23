@@ -15,6 +15,11 @@ Education
 
 Work experience
 ======
+* **Research Intern**, New York University Courant Institute - New York City, NY (May 2026-September 2026)
+  * Studied Random Matrix Theory under Dr. Simona Diaconu at NYU Courant
+  * Wrote and presented abstract at NYU Courant
+  * Proved results on the extreme eigenvalues of dependent random matrix theory ensembles
+
 * **Machine Learning Researcher**, New York University Langone Health — New York City, NY (November 2023–Present)
   * Preprocessed hippocampus and visual cortex neural population data using Python and MATLAB
   * Trained and fine-tuned Transformer models on time-series data using PyTorch and Lightning frameworks
@@ -53,5 +58,13 @@ Awards
   <li>
     <span>Dean's List</span>
     <span>NYU Tandon School of Engineering, 2023-2026</span>
+  </li>
+  <li>
+      <span>Summer Undergraduate Research Experience Grant</span>
+      <span>NYU Courant, 2026</span>
+  </li>
+  <li>
+    <span>Undergraduate Summer Research Program Grant</span>
+    <span>NYU Tandon School of Engineering, 2026</span>
   </li>
 </ul>
