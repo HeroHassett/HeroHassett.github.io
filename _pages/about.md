@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a third year undergraduate in Honors Mathematics and Computer Science at NYU Tandon School of Engineering. I am also a student researcher at the Computational Neuroscience Lab
+I am a fourth year undergraduate in Honors Mathematics and Computer Science at NYU's Tandon School of Engineering. I am also a student researcher at the Computational Neuroscience Lab
 ([CN3](https://cn3laboratory.org/home.html)) at NYU Langone.
 
 **I study how to train and adapt large language models**: [[Neural population decoding]](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138), [[Transformer evaluation]](https://iovs.arvojournals.org/article.aspx?articleid=2786644).
