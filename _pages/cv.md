@@ -19,7 +19,7 @@ Work experience
   * Grader for MA-UY 2224, Data Analysis. Fall 2026
 
 * **Research Intern**, NYU Courant Institute of Mathematical Sciences - New York City, NY (May 2026-September 2026)
-  * Studied Random Matrix Theory under Dr. Simona Diaconu at NYU Courant
+  * Studied Random Matrix Theory under Dr. Simona Diaconu
   * Wrote and presented abstract at NYU Courant
   * Proved results on the extreme eigenvalues of dependent random matrix theory ensembles
 
