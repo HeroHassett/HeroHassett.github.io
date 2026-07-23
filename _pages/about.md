@@ -20,9 +20,9 @@ In my spare time, I enjoy reading, running, and snowboarding.
   <h2 class="news-heading">News</h2>
   <dl class="news-list">
     <dt>March 2026</dt>
-    <dd>Accepted to NYU Courant's Summer Undergraduate Research Experience (<a href="https://math.nyu.edu/dynamic/undergrad/ba-cas/activities-research/summer-undergraduate-research-experience/">SURE</a>).</dd>
+    <dd>Accepted to NYU Courant's 2026 <a href="https://math.nyu.edu/dynamic/undergrad/ba-cas/activities-research/summer-undergraduate-research-experience/">Summer Undergraduate Research Experience</a>.</dd>
     <dt>March 2026</dt>
-    <dd>Accepted to NYU Tandon's Undergraduate Summer Research Program (<a href="https://engineering.nyu.edu/research/student-research/undergraduate-summer-research-program"> UGSRP</a>).</dd>
+    <dd>Accepted to NYU Tandon's 2026 <a href="https://engineering.nyu.edu/research/student-research/undergraduate-summer-research-program">Undergraduate Summer Research Program</a>.</dd>
     <dt>August 2025</dt>
     <dd><a href="https://ieeexplore.ieee.org/document/11589043">Transformer conference paper</a> was accepted to <a href="https://neuro.embs.org/2025/">IEEE NER 2025</a>.</dd>
     <dt>March 2023</dt>
