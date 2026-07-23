@@ -26,6 +26,6 @@ In my spare time, I enjoy reading, running, and snowboarding.
     <dt>August 2025</dt>
     <dd><a href="https://ieeexplore.ieee.org/document/11589043">Transformer conference paper</a> was accepted to <a href="https://neuro.embs.org/2025/">IEEE NER 2025</a>.</dd>
     <dt>March 2023</dt>
-    <dd><a href="https://iovs.arvojournals.org/article.aspx?articleid=2786644">Transformer evaluation abstract</a> accepted to <a href="https://www.arvo.org/annual-meeting/about/past-meetings">ARVO 2023</a> conference.</dd>
+    <dd><a href="https://iovs.arvojournals.org/article.aspx?articleid=2786644">Transformer evaluation abstract</a> accepted to <a href="https://www.arvo.org/annual-meeting/about/past-meetings">ARVO 2023</a>.</dd>
   </dl>
 </section>
