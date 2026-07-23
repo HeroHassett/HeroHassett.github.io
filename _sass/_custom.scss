@@ -60,3 +60,24 @@
     font-weight: 600;
   }
 }
+
+.cv-awards li {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.cv-awards li span:last-child {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .cv-awards li {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .cv-awards li span:last-child {
+    text-align: left;
+  }
+}

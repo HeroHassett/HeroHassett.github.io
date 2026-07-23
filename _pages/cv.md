@@ -29,15 +29,7 @@ Work experience
   * Github University
   * Duties included: Tagging issues
   * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+
 
 Publications
 ======
@@ -45,8 +37,12 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Courses
-======
-  <ul>{% for post in site.courses reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+
+Awards
+=====
+<ul class="cv-awards">
+  <li>
+    <span>Dean's List</span>
+    <span>NYU Tandon School of Engineering, 2023-2026</span>
+  </li>
+</ul>
