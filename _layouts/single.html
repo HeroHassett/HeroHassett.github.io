@@ -51,14 +51,14 @@ layout: default
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}
             {% if page.paperurl or page.slidesurl or page.posterurl %}
               <br />
-              {% if page.paperurl %}<a href="{{ page.paperurl }}">Download Paper</a>{% endif %}
+              {% if page.paperurl %}<a href="{{ page.paperurl }}">{{ page.paperlabel | default: "Download Paper" }}</a>{% endif %}
               {% if page.slidesurl %}{% if page.paperurl %} | {% endif %}<a href="{{ page.slidesurl }}">Download Slides</a>{% endif %}
               {% if page.posterurl %}{% if page.paperurl or page.slidesurl %} | {% endif %}<a href="{{ page.posterurl }}">Download Poster</a>{% endif %}
             {% endif %}
           </p>
         {% elsif page.paperurl or page.slidesurl or page.posterurl %}
           <p style="font-size: smaller">
-            {% if page.paperurl %}<a href="{{ page.paperurl }}">Download Paper</a>{% endif %}
+            {% if page.paperurl %}<a href="{{ page.paperurl }}">{{ page.paperlabel | default: "Download Paper" }}</a>{% endif %}
             {% if page.slidesurl %}{% if page.paperurl %} | {% endif %}<a href="{{ page.slidesurl }}">Download Slides</a>{% endif %}
             {% if page.posterurl %}{% if page.paperurl or page.slidesurl %} | {% endif %}<a href="{{ page.posterurl }}">Download Poster</a>{% endif %}
           </p>

@@ -10,7 +10,7 @@ redirect_from:
 I am a fourth year undergraduate student majoring in Honors Mathematics and Computer Science at NYU's Tandon School of Engineering. I am also a student researcher at NYU Langone's Computational Neuroscience Lab
 ([CN3](https://cn3laboratory.org/home.html)).
 
-**I study how to train and adapt large language models**: [[Neural population decoding]](https://cmsworkshops.com/NER2025/view_paper.php?PaperNum=1138), [[Transformer evaluation]](https://iovs.arvojournals.org/article.aspx?articleid=2786644).
+**I study how to train and adapt large language models**: [[Neural population decoding]](https://ieeexplore.ieee.org/abstract/document/11589043), [[Transformer evaluation]](https://iovs.arvojournals.org/article.aspx?articleid=2786644).
 
 I am also interested in data science and teaching mathematics ([discrete math lecture notes](https://github.com/HeroHassett/Discrete-Math-Lessons)).
 

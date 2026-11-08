@@ -159,6 +159,7 @@ include:
   - _pages
   - files
 exclude:
+  - publications_templates
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

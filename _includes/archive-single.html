@@ -56,14 +56,14 @@
       <p>Recommended citation: {{ post.citation }}
         {% if post.paperurl or post.slidesurl or post.posterurl %}
           <br />
-          {% if post.paperurl %}<a href="{{ post.paperurl }}">Download Paper</a>{% endif %}
+          {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.paperlabel | default: "Download Paper" }}</a>{% endif %}
           {% if post.slidesurl %}{% if post.paperurl %} | {% endif %}<a href="{{ post.slidesurl }}">Download Slides</a>{% endif %}
           {% if post.posterurl %}{% if post.paperurl or post.slidesurl %} | {% endif %}<a href="{{ post.posterurl }}">Download Poster</a>{% endif %}
         {% endif %}
       </p>
     {% elsif post.paperurl or post.slidesurl or post.posterurl %}
       <p>
-        {% if post.paperurl %}<a href="{{ post.paperurl }}">Download Paper</a>{% endif %}
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.paperlabel | default: "Download Paper" }}</a>{% endif %}
         {% if post.slidesurl %}{% if post.paperurl %} | {% endif %}<a href="{{ post.slidesurl }}">Download Slides</a>{% endif %}
         {% if post.posterurl %}{% if post.paperurl or post.slidesurl %} | {% endif %}<a href="{{ post.posterurl }}">Download Poster</a>{% endif %}
       </p>
