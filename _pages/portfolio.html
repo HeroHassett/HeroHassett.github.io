@@ -1,14 +1,17 @@
 ---
 layout: archive
-title: "Portfolio"
-permalink: /portfolio/
+title: "Software projects"
+permalink: /projects/
+redirect_from:
+  - /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
 
-{% for post in site.portfolio %}
+{% assign projects = site.portfolio | sort: "project_order" %}
+{% for post in projects %}
   {% include archive-single.html %}
 {% endfor %}
 

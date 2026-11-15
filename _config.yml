@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Alex's Homepage"
 title_separator          : "-"
 name                     : &name "Alex Hassett"
-description              : &description "personal description"
+description              : &description "Alex Hassett — mathematics, statistical machine learning, and research at NYU."
 url                      : https://herohassett.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "HeroHassett/HeroHassett.github.io"
@@ -84,6 +84,8 @@ publication_category:
     title: 'Conference Papers'
   abstracts:
     title: 'Abstracts'
+  reports:
+    title: 'Research Reports'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -159,6 +161,31 @@ include:
   - _pages
   - files
 exclude:
+  # Keep unused theme examples in source without publishing them.
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
   - publications_templates
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -329,10 +356,10 @@ whitelist:
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
-  type: liquid
+  type: false
   path: /categories/
 tag_archive:
-  type: liquid
+  type: false
   path: /tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:

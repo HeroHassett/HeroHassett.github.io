@@ -3,7 +3,7 @@ title: "Rodent hippocampal-cortical population decoding and interactions in epis
 collection: publications
 category: conferences
 permalink: /publication/2025-11-17-neural-population-decoding-paper
-excerpt: 'This paper is about using transformers to perform cross-species neural population decoding.'
+excerpt: 'Transformer models for neural population decoding.'
 date: 2025-11-14
 venue: '2025 12th International IEEE/EMBS Conference on Neural Engineering (NER), San Diego, CA, USA.'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/11589043'
