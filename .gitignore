@@ -12,3 +12,6 @@ Gemfile.lock
 node_modules
 package-lock.json
 .DS_Store
+
+# Downloads on the site should be PDFs, never Word files
+files/*.docx
